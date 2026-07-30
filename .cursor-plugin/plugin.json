@@ -1,0 +1,35 @@
+{
+  "name": "paybond",
+  "displayName": "Paybond",
+  "version": "0.1.0",
+  "description": "Agents don't get paid until the work is proven. Paybond authorizes AI purchases against budget and policy, then releases payment only against signed completion evidence.",
+  "author": {
+    "name": "Paybond",
+    "email": "support@paybond.ai"
+  },
+  "homepage": "https://paybond.ai",
+  "repository": "https://github.com/nonameuserd/paybond-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "paybond",
+    "mcp",
+    "agent-spend",
+    "agentic-payments",
+    "agentic-commerce",
+    "escrow",
+    "spend-controls",
+    "receipts"
+  ],
+  "logo": "assets/logo.svg",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "PAYBOND_API_KEY": {
+        "type": "string",
+        "title": "Paybond API key",
+        "description": "Paybond service-account API key (paybond_sk_sandbox_... or paybond_sk_live_...). Create a free sandbox key with `npx -p @paybond/kit paybond login`, or a production key in Console."
+      }
+    },
+    "required": ["PAYBOND_API_KEY"]
+  }
+}

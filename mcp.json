@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "paybond": {
+      "command": "npx",
+      "args": ["-y", "-p", "@paybond/kit", "paybond-mcp-server"],
+      "env": {
+        "PAYBOND_API_KEY": "${PAYBOND_API_KEY}"
+      }
+    }
+  }
+}
